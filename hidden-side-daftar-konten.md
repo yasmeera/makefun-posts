@@ -73,8 +73,9 @@ Standar: 35–45 detik, vertikal 9:16, dubbing + subtitle Indonesia, visual cine
 68. ✅ **Hewan** — Mengapa Ubur-Ubur Bisa Hidup Tanpa Otak?
 69. ✅ **Alam** — Bagaimana Batu Bisa Bergerak Sendiri di Gurun?
 70. **Luar Angkasa** — Mengapa Matahari Tidak Membakar Bumi?
+71. ✅ **Otak** — Mengapa Kita Merasa Pernah Mengalami Sesuatu yang Baru Pertama Kali Terjadi? (Déjà Vu)
 
-Catatan status: yang sudah jadi video 11 (stok resmi): Langit, Air, Atom, Bulan, Matahari, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, dan Batu Bergerak di Gurun. Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
+Catatan status: yang sudah jadi video 12 (stok resmi): Langit, Air, Atom, Bulan, Matahari, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, dan Déjà Vu (19 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
 
 ## Link Video (yang sudah jadi)
 
@@ -89,3 +90,4 @@ Catatan status: yang sudah jadi video 11 (stok resmi): Langit, Air, Atom, Bulan,
 - 56. Gurun: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-056-cold-desert-night-final.mp4
 - 68. Ubur-Ubur Tanpa Otak: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-068-jellyfish-no-brain-final.mp4
 - 69. Batu Bergerak di Gurun: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-069-sailing-stones-final.mp4
+- 71. Déjà Vu: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-071-deja-vu-final.mp4
