@@ -44,7 +44,7 @@ Standar: 35–45 detik, vertikal 9:16, dubbing + subtitle Indonesia, visual cine
 39. **Tubuh** — Mengapa Kita Bisa Bersin dengan Mata Terbuka?
 40. **Psikologi** — Mengapa Kita Kadang Merasa Sedang Diperhatikan dari Belakang? (judul terpotong di screenshot pengguna 18 Des 2026, dilengkapi dari konteks)
 41. **Bintang** — Apakah Bintang yang Kita Lihat Mungkin Sudah Mati?
-42. **Lubang Hitam** — Apa yang Terjadi Jika Kita Mendekati Lubang Hitam?
+42. ✅ **Lubang Hitam** — Apa yang Terjadi Jika Kita Mendekati Lubang Hitam?
 43. **Bumi** — Mengapa Kita Tidak Merasakan Bumi Berputar?
 44. **Bulan** — Mengapa Kita Selalu Melihat Sisi Bulan yang Sama?
 45. **Luar Angkasa** — Mengapa Astronaut Bisa Melayang?
@@ -75,7 +75,7 @@ Standar: 35–45 detik, vertikal 9:16, dubbing + subtitle Indonesia, visual cine
 70. **Luar Angkasa** — Mengapa Matahari Tidak Membakar Bumi?
 71. ✅ **Otak** — Mengapa Kita Merasa Pernah Mengalami Sesuatu yang Baru Pertama Kali Terjadi? (Déjà Vu)
 
-Catatan status: yang sudah jadi video 12 (stok resmi): Langit, Air, Atom, Bulan, Matahari, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, dan Déjà Vu (19 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
+Catatan status: yang sudah jadi video 13 (stok resmi): Langit, Air, Atom, Bulan, Matahari, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, Déjà Vu, dan Lubang Hitam (19 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
 
 ## Link Video (yang sudah jadi)
 
@@ -91,3 +91,4 @@ Catatan status: yang sudah jadi video 12 (stok resmi): Langit, Air, Atom, Bulan,
 - 68. Ubur-Ubur Tanpa Otak: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-068-jellyfish-no-brain-final.mp4
 - 69. Batu Bergerak di Gurun: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-069-sailing-stones-final.mp4
 - 71. Déjà Vu: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-071-deja-vu-final.mp4
+- 42. Lubang Hitam: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-042-black-hole-final.mp4
