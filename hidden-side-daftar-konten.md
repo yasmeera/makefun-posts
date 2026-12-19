@@ -67,14 +67,14 @@ Standar: 35–45 detik, vertikal 9:16, dubbing + subtitle Indonesia, visual cine
 62. **Tubuh** — Mengapa Kita Tidak Bisa Mencium Bau Tubuh Sendiri?
 63. **Luar Angkasa** — Apa yang Terjadi Jika Dua Planet Bertabrakan?
 64. **Hewan** — Bagaimana Kelelawar Bisa Terbang Tanpa Menabrak Benda dalam Kegelapan?
-65. **Bumi** — Mengapa Ada Tempat di Bumi yang Tidak Pernah Terkena Sinar Matahari?
+65. ✅ **Bumi** — Mengapa Ada Tempat di Bumi yang Tidak Pernah Terkena Sinar Matahari?
 66. **Otak** — Mengapa Kita Bisa Mendengar Suara yang Sebenarnya Tidak Ada?
 67. **Air** — Mengapa Air Terjun Tidak Pernah Berhenti Mengalir?
 68. ✅ **Hewan** — Mengapa Ubur-Ubur Bisa Hidup Tanpa Otak?
 69. ✅ **Alam** — Bagaimana Batu Bisa Bergerak Sendiri di Gurun?
 70. **Luar Angkasa** — Mengapa Matahari Tidak Membakar Bumi?
 
-Catatan status: yang sudah jadi video 13 (stok resmi): Langit, Air, Atom, Bulan, Matahari, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, Déjà Vu, dan Lubang Hitam (19 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
+Catatan status: yang sudah jadi video 14 (stok resmi): Langit, Air, Atom, Bulan, Matahari, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, Déjà Vu, Lubang Hitam, dan Tempat Tanpa Sinar Matahari (19 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
 
 ## Link Video (yang sudah jadi)
 
@@ -91,3 +91,4 @@ Catatan status: yang sudah jadi video 13 (stok resmi): Langit, Air, Atom, Bulan,
 - 69. Batu Bergerak di Gurun: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-069-sailing-stones-final.mp4
 - 30. Déjà Vu: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-071-deja-vu-final.mp4
 - 42. Lubang Hitam: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-042-black-hole-final.mp4
+- 65. Tanpa Sinar Matahari: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-065-no-sunlight-final.mp4
