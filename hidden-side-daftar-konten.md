@@ -14,7 +14,7 @@ Standar: 35–45 detik, vertikal 9:16, dubbing + subtitle Indonesia, visual cine
 9. **Hujan** — Aroma Setelah Hujan Punya Nama: Petrichor
 10. **Kulit** — Kulit Manusia Terus Memperbarui Dirinya
 11. **Otak** — Mengapa Kita Tidak Bisa Menggelitik Diri Sendiri?
-12. **Memori** — Mengapa Bau Bisa Mengingatkan Kita pada Masa Lalu?
+12. ✅ **Memori** — Mengapa Bau Bisa Mengingatkan Kita pada Masa Lalu? https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-012-smell-memory-final.mp4
 13. ✅ **Bulan** — Mengapa Bulan Terlihat Lebih Besar di Dekat Horizon?
 14. **Tidur** — Mengapa Kita Bisa Bermimpi?
 15. **Tubuh** — Mengapa Jari Bisa Keriput Saat Terendam Air?
@@ -22,7 +22,7 @@ Standar: 35–45 detik, vertikal 9:16, dubbing + subtitle Indonesia, visual cine
 17. ✅ **Luar Angkasa** — Apakah Matahari Benar-Benar Berwarna Kuning?
 18. **Fisika** — Mengapa Kita Tidak Bisa Menembus Tembok?
 19. **Penglihatan** — Mengapa Mata Manusia Memiliki Titik Buta?
-20. **Laut** — Bagaimana Hewan Laut Menghasilkan Cahaya?
+20. ✅ **Laut** — Bagaimana Hewan Laut Menghasilkan Cahaya? https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-020-sea-creatures-light-final.mp4
 21. **Waktu** — Mengapa Waktu Terasa Lebih Cepat Saat Dewasa?
 22. ✅ **Es** — Mengapa Es Mengapung di Atas Air?
 23. **Suara** — Mengapa Suara Tidak Bisa Merambat di Ruang Hampa?
@@ -74,7 +74,7 @@ Standar: 35–45 detik, vertikal 9:16, dubbing + subtitle Indonesia, visual cine
 69. ✅ **Alam** — Bagaimana Batu Bisa Bergerak Sendiri di Gurun?
 70. **Luar Angkasa** — Mengapa Matahari Tidak Membakar Bumi?
 
-Catatan status: yang sudah jadi video 14 (stok resmi): Langit, Air, Atom, Bulan, Matahari, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, Déjà Vu, Lubang Hitam, dan Tempat Tanpa Sinar Matahari (19 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
+Catatan status: yang sudah jadi video 16 (stok resmi): Langit, Air, Atom, Memori (bau), Bulan, Matahari, Hewan Laut Bercahaya, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, Déjà Vu, Lubang Hitam, dan Tempat Tanpa Sinar Matahari (21 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
 
 ## Link Video (yang sudah jadi)
 
@@ -92,3 +92,5 @@ Catatan status: yang sudah jadi video 14 (stok resmi): Langit, Air, Atom, Bulan,
 - 30. Déjà Vu: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-071-deja-vu-final.mp4
 - 42. Lubang Hitam: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-042-black-hole-final.mp4
 - 65. Tanpa Sinar Matahari: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-065-no-sunlight-final.mp4
+- 12. Memori (bau): https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-012-smell-memory-final.mp4
+- 20. Hewan Laut Bercahaya: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-020-sea-creatures-light-final.mp4
