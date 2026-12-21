@@ -16,7 +16,7 @@ Standar: 40–45 detik (min 40, maks 45), vertikal 9:16, dubbing + subtitle Indo
 11. **Otak** — Mengapa Kita Tidak Bisa Menggelitik Diri Sendiri?
 12. ✅ **Memori** — Mengapa Bau Bisa Mengingatkan Kita pada Masa Lalu? https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-012-smell-memory-final.mp4
 13. ✅ **Bulan** — Mengapa Bulan Terlihat Lebih Besar di Dekat Horizon?
-14. **Tidur** — Mengapa Kita Bisa Bermimpi?
+14. ✅ **Tidur** — Mengapa Kita Bisa Bermimpi?
 15. **Tubuh** — Mengapa Jari Bisa Keriput Saat Terendam Air?
 16. **Hewan** — Bagaimana Burung Mengetahui Arah Migrasi?
 17. ✅ **Luar Angkasa** — Apakah Matahari Benar-Benar Berwarna Kuning?
@@ -74,7 +74,7 @@ Standar: 40–45 detik (min 40, maks 45), vertikal 9:16, dubbing + subtitle Indo
 69. ✅ **Alam** — Bagaimana Batu Bisa Bergerak Sendiri di Gurun?
 70. **Luar Angkasa** — Mengapa Matahari Tidak Membakar Bumi?
 
-Catatan status: yang sudah jadi video 17 (stok resmi): Langit, Air, Atom, Memori (bau), Bulan, Matahari, Hewan Laut Bercahaya, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, Déjà Vu, Lubang Hitam, Tempat Tanpa Sinar Matahari, dan Seluruh Es Mencair (21 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
+Catatan status: yang sudah jadi video 18 (stok resmi): Langit, Air, Atom, Memori (bau), Bulan, Matahari, Hewan Laut Bercahaya, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, Déjà Vu, Lubang Hitam, Tempat Tanpa Sinar Matahari, Seluruh Es Mencair, dan Mimpi (21 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
 
 ## Link Video (yang sudah jadi)
 
@@ -95,3 +95,4 @@ Catatan status: yang sudah jadi video 17 (stok resmi): Langit, Air, Atom, Memori
 - 12. Memori (bau): https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-012-smell-memory-final.mp4
 - 20. Hewan Laut Bercahaya: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-020-sea-creatures-light-final.mp4
 - 59. Seluruh Es Mencair: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-059-all-ice-melts-final.mp4
+- 14. Mimpi: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-014-why-we-dream-final.mp4
