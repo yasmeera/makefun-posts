@@ -15,9 +15,7 @@ INSTRUKSI (jangan ikut dipublish):
 
 Every day, hundreds of new pools appear on Solana. Most of them will be dead within days: liquidity pulled, volume gone, a chart that flatlines into nothing. The hard part is not finding new pools — any feed can do that. The hard part is deciding, quickly and honestly, which ones are even worth a second look.
 
-That is the problem I built **PoolWatch Agent** for, as my AI Agents track entry in the CoinGecko Long Tail Hackathon. It is a small autonomous agent with one job: work the Solana long tail so a human doesn't have to stare at it. It scans the newest and trending Solana pools, scores each one's health with transparent rules, decides **IGNORE / WATCH / ALERT**, and writes an evidence brief for everything it flags. It never trades, never signs, and never touches a wallet. It monitors and explains; a human decides.
-
-You can run it in the browser at [yasmeera.github.io/poolwatch-agent](https://yasmeera.github.io/poolwatch-agent/), or in a terminal with `npm run agent -- --live`. The code is open at [github.com/yasmeera/poolwatch-agent](https://github.com/yasmeera/poolwatch-agent).
+That is the problem I built **PoolWatch Agent** for, as my AI Agents track entry in the CoinGecko Long Tail Hackathon. It scans the newest and trending Solana pools, scores each one's health with transparent rules, decides **IGNORE / WATCH / ALERT**, and writes an evidence brief for everything it flags. It never trades, never signs, and never touches a wallet. It monitors and explains; a human decides. Try it at [yasmeera.github.io/poolwatch-agent](https://yasmeera.github.io/poolwatch-agent/) or run `npm run agent -- --live`; the code is open at [github.com/yasmeera/poolwatch-agent](https://github.com/yasmeera/poolwatch-agent).
 
 ## The agent loop
 
@@ -50,9 +48,7 @@ CoinGecko data is the agent's only market-data source, which kept the design hon
 
 GeckoTerminal supplies every pool the agent scans: reserve liquidity, 24h volume, transaction counts, unique buyers, venue, and creation time across Pump.fun, PumpSwap, Raydium, Meteora, Orca, and other Solana venues. The CoinGecko API supplies SOL price and 24h change as market context for every cycle, because a pool's numbers mean something different when SOL itself is moving.
 
-With a Demo or Pro API key in `.env`, onchain calls route through the CoinGecko API `/onchain` endpoints, which share the same data model. Keyless public mode works out of the box, and a bundled snapshot acts as fallback so the agent always completes a cycle even under rate limits. That fallback mattered more than I expected: an agent that dies on a rate limit mid-scan teaches its user to stop trusting it.
-
-One architectural choice I'm glad I made: the web console and the CLI share the exact same agent core (`public/agent-core.js`). The agent a judge sees in the UI is byte-for-byte the agent that runs in a terminal. Zero dependencies, Node 18 or newer.
+With a Demo or Pro API key in `.env`, onchain calls route through the CoinGecko API `/onchain` endpoints (same data model). Keyless public mode works out of the box, and a bundled snapshot is the fallback so the agent always completes a cycle even under rate limits — an agent that dies mid-scan teaches its user to stop trusting it. The web console and CLI also share the exact same agent core (`public/agent-core.js`), zero dependencies, Node 18+.
 
 ## What the agent refuses to claim
 
@@ -62,9 +58,9 @@ The health score is a heuristic over public metrics, not financial advice and no
 
 ## Lessons from building three long-tail tools
 
-PoolWatch was one of three projects I submitted to the hackathon, and they ended up teaching me the same lesson from three angles. **Launchpad Survival** (Analytics) sampled Solana pools from GeckoTerminal's `new_pools` feed and venue listings to draw a survival curve — how long launches actually live — and forced me to confront survivorship bias head-on: older cohorts only include pools still visible on listings, so the right side of the curve is an upper bound, and the page says so. **TrueExit** (Trading) answers "what would you actually get if you sold?" by solving the constant-product formula exactly, showing how price impact quietly eats the chart price in thin pools.
+PoolWatch was one of three projects I submitted, and they taught the same lesson from three angles. **Launchpad Survival** (Analytics) drew a survival curve of Solana launches from GeckoTerminal's `new_pools` feed and venue listings, confronting survivorship bias head-on: older cohorts only include pools still visible on listings, so that side of the curve is an upper bound, and the page says so. **TrueExit** (Trading) answers "what would you actually get if you sold?" by solving the constant-product formula exactly, showing how price impact eats the chart price in thin pools.
 
-Across all three, the pattern was consistent: the data is plentiful, but the honest interpretation is the product. Log scales instead of linear ones, because liquidity spans orders of magnitude. Renormalizing instead of zero-filling missing data. Publishing weights and venue-trust judgments in the code where anyone can audit or change them. Naming the bias in the chart instead of letting a clean curve imply false precision.
+Across all three: the data is plentiful, but the honest interpretation is the product. Log scales, because liquidity spans orders of magnitude. Renormalizing instead of zero-filling missing data. Publishing weights in code anyone can audit. Naming the bias instead of letting a clean curve imply false precision.
 
 If I extend PoolWatch next, it will be in that same direction: track how its ALERT and WATCH decisions age over the following days, and publish the hit rate — including the misses. An agent that grades its own past decisions in public is one you can actually calibrate trust against.
 
