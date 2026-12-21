@@ -1,7 +1,7 @@
 # THE HIDDEN SIDE OF EVERYTHING — Daftar Ide Konten
 
 Konsep: mengungkap fakta tersembunyi, fenomena unik, dan pengetahuan menarik dari hal-hal sehari-hari.
-Standar: 35–45 detik, vertikal 9:16, dubbing + subtitle Indonesia, visual cinematic documentary, maskot tetap The Explorer, informasi akurat.
+Standar: 40–45 detik (min 40, maks 45), vertikal 9:16, dubbing + subtitle Indonesia, visual cinematic documentary, maskot tetap The Explorer, informasi akurat.
 
 1. **Cermin** — Cermin Sebenarnya Tidak Membalik Kiri dan Kanan
 2. **Pisang** — Pisang Ternyata Termasuk Buah Beri
@@ -61,7 +61,7 @@ Standar: 35–45 detik, vertikal 9:16, dubbing + subtitle Indonesia, visual cine
 56. ✅ **Gurun** — Mengapa Gurun Bisa Sangat Dingin pada Malam Hari?
 57. **Hewan** — Mengapa Flamingo Bisa Berdiri dengan Satu Kaki?
 58. **Luar Angkasa** — Mengapa Jejak Kaki Astronaut Bisa Bertahan Sangat Lama di Bulan?
-59. **Bumi** — Apa yang Terjadi Jika Seluruh Es di Bumi Mencair?
+59. ✅ **Bumi** — Apa yang Terjadi Jika Seluruh Es di Bumi Mencair?
 60. **Waktu** — Mengapa Kita Tidak Bisa Mengingat Saat Masih Bayi?
 61. **Laut** — Mengapa Ada Danau di Dasar Laut?
 62. **Tubuh** — Mengapa Kita Tidak Bisa Mencium Bau Tubuh Sendiri?
@@ -74,7 +74,7 @@ Standar: 35–45 detik, vertikal 9:16, dubbing + subtitle Indonesia, visual cine
 69. ✅ **Alam** — Bagaimana Batu Bisa Bergerak Sendiri di Gurun?
 70. **Luar Angkasa** — Mengapa Matahari Tidak Membakar Bumi?
 
-Catatan status: yang sudah jadi video 16 (stok resmi): Langit, Air, Atom, Memori (bau), Bulan, Matahari, Hewan Laut Bercahaya, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, Déjà Vu, Lubang Hitam, dan Tempat Tanpa Sinar Matahari (21 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
+Catatan status: yang sudah jadi video 17 (stok resmi): Langit, Air, Atom, Memori (bau), Bulan, Matahari, Hewan Laut Bercahaya, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, Déjà Vu, Lubang Hitam, Tempat Tanpa Sinar Matahari, dan Seluruh Es Mencair (21 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
 
 ## Link Video (yang sudah jadi)
 
@@ -94,3 +94,4 @@ Catatan status: yang sudah jadi video 16 (stok resmi): Langit, Air, Atom, Memori
 - 65. Tanpa Sinar Matahari: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-065-no-sunlight-final.mp4
 - 12. Memori (bau): https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-012-smell-memory-final.mp4
 - 20. Hewan Laut Bercahaya: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-020-sea-creatures-light-final.mp4
+- 59. Seluruh Es Mencair: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-059-all-ice-melts-final.mp4
