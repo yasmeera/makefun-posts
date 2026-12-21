@@ -54,7 +54,7 @@ Standar: 40–45 detik (min 40, maks 45), vertikal 9:16, dubbing + subtitle Indo
 49. **Antartika** — Mengapa Antartika Termasuk Gurun Terbesar di Dunia? (judul terpotong di screenshot pengguna 18 Des 2026, dilengkapi dari konteks)
 50. **Hewan** — Bagaimana Beruang Bisa Tidur Selama Berbulan-bulan Tanpa Makan?
 51. **Tubuh** — Mengapa Lambung Tidak Mencerna Dirinya Sendiri?
-52. **Laut** — Apa yang Sebenarnya Ada di Dasar Palung Terdalam Bumi?
+52. ✅ **Laut** — Apa yang Sebenarnya Ada di Dasar Palung Terdalam Bumi?
 53. **Tumbuhan** — Apakah Tumbuhan Bisa Saling Berkomunikasi?
 54. **Otak** — Mengapa Kita Bisa Merasakan Nyeri Saat Melihat Orang Lain Terluka?
 55. **Fisika** — Mengapa Air Bisa Mendidih Tanpa Menjadi Panas?
@@ -74,7 +74,7 @@ Standar: 40–45 detik (min 40, maks 45), vertikal 9:16, dubbing + subtitle Indo
 69. ✅ **Alam** — Bagaimana Batu Bisa Bergerak Sendiri di Gurun?
 70. **Luar Angkasa** — Mengapa Matahari Tidak Membakar Bumi?
 
-Catatan status: yang sudah jadi video 18 (stok resmi): Langit, Air, Atom, Memori (bau), Bulan, Matahari, Hewan Laut Bercahaya, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, Déjà Vu, Lubang Hitam, Tempat Tanpa Sinar Matahari, Seluruh Es Mencair, dan Mimpi (21 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
+Catatan status: yang sudah jadi video 19 (stok resmi): Langit, Air, Atom, Memori (bau), Bulan, Matahari, Hewan Laut Bercahaya, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, Déjà Vu, Lubang Hitam, Tempat Tanpa Sinar Matahari, Seluruh Es Mencair, Mimpi, dan Palung Terdalam (21 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
 
 ## Link Video (yang sudah jadi)
 
@@ -96,3 +96,4 @@ Catatan status: yang sudah jadi video 18 (stok resmi): Langit, Air, Atom, Memori
 - 20. Hewan Laut Bercahaya: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-020-sea-creatures-light-final.mp4
 - 59. Seluruh Es Mencair: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-059-all-ice-melts-final.mp4
 - 14. Mimpi: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-014-why-we-dream-final.mp4
+- 52. Palung Terdalam: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-052-deepest-ocean-trench-final.mp4
