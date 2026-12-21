@@ -9,7 +9,7 @@ Video: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-025
 
 Judul:
 ```
-Kenapa Petir Terlihat Dulu, Guntur Menyusul?
+Mengapa Petir Bisa Terlihat Sebelum Guntur Terdengar?
 ```
 Hashtag YouTube:
 ```
