@@ -74,7 +74,7 @@ Standar: 40–45 detik (min 40, maks 45), vertikal 9:16, dubbing + subtitle Indo
 69. ✅ **Alam** — Bagaimana Batu Bisa Bergerak Sendiri di Gurun?
 70. **Luar Angkasa** — Mengapa Matahari Tidak Membakar Bumi?
 
-Catatan status: yang sudah jadi video 19 (stok resmi): Langit, Air, Atom, Memori (bau), Bulan, Matahari, Hewan Laut Bercahaya, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, Déjà Vu, Lubang Hitam, Tempat Tanpa Sinar Matahari, Seluruh Es Mencair, Mimpi, dan Palung Terdalam (21 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
+Catatan status: yang sudah jadi video 21 (stok resmi): Langit, Air, Atom, Memori (bau), Bulan, Matahari, Hewan Laut Bercahaya, Es, Petir, Suara di Luar Angkasa, Gurun, Ubur-Ubur Tanpa Otak, Batu Bergerak di Gurun, Déjà Vu, Lubang Hitam, Tempat Tanpa Sinar Matahari, Seluruh Es Mencair, Mimpi, Palung Terdalam, Waktu di Luar Angkasa (#4, 22 Des 2026), dan Kepingan Salju (di luar daftar 70, lolos 23 Des 2026). Cermin versi maskot belum dibuat. Nomor hanya daftar ide, tidak wajib berurutan — pengguna membuat videonya acak.
 
 ## Link Video (yang sudah jadi)
 
@@ -97,3 +97,4 @@ Catatan status: yang sudah jadi video 19 (stok resmi): Langit, Air, Atom, Memori
 - 59. Seluruh Es Mencair: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-059-all-ice-melts-final.mp4
 - 14. Mimpi: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-014-why-we-dream-final.mp4
 - 52. Palung Terdalam: https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-052-deepest-ocean-trench-final.mp4
+- Kepingan Salju (di luar daftar 70): https://raw.githubusercontent.com/yasmeera/makefun-posts/main/episode-snowflake-six-sides-final.mp4
